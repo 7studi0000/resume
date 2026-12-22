@@ -1,0 +1,36 @@
+/* テンプレートの styles.css は触らず、変えたいところだけをここで上書きする */
+:root {
+  --bs-primary: #b8391b;
+  --bs-primary-rgb: 184, 57, 27;
+}
+body {
+  color: #4b545c;
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.9;
+}
+h3,
+.subheading {
+  font-family: "Noto Sans JP", sans-serif;
+  text-transform: none;
+}
+h3 { font-size: 1.75rem; font-weight: 700; }
+.subheading { font-size: 1.25rem; font-weight: 700; }
+p.lead { font-size: 1.1rem; }
+p, li { max-width: 42em; }
+a { color: #b8391b; }
+.social-icons .social-icon { font-weight: 700; text-decoration: none; }
+.social-icons .social-icon:hover { background-color: #b8391b; }
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  padding: 0;
+  list-style: none;
+}
+.skill-list li { min-width: 5.5rem; text-align: center; }
+.skill-list svg { display: block; height: 3rem; margin: 0 auto 0.5rem; }
+.credit { font-size: 0.875rem; }
+/* 内容が短い節に空白ができすぎないようにする */
+@media (min-width: 768px) {
+  #experience, #skills, #learning { min-height: 0; }
+}
